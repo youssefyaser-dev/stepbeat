@@ -1,0 +1,1 @@
+{ "name": "stepbeat", "version": "1.0.0", "description": "A 16 step drum machine in the browser: Euclidean fills, swing, shareable pattern codes and Web Audio voices.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8798" }, "license": "MIT" }

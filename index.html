@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Stepbeat</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>step<b>beat</b></h1><div class="top"><select id="preset" aria-label="Preset"></select><button id="theme" aria-label="Toggle theme">◐</button></div></header>
+<main>
+<section class="machine"><div id="grid" class="grid"></div>
+<div class="ctl"><button id="play" class="go">Play</button>
+<label>Tempo <output id="bo"></output><input id="bpm" type="range" min="60" max="180"></label>
+<label>Swing <output id="so"></output><input id="swing" type="range" min="0" max="100"></label>
+<button id="clear">Clear</button><button id="share">Copy code</button></div></section>
+<section class="euc"><h2>Euclid fill</h2><div class="row"><select id="etrack"></select><label>Hits <input id="ek" type="number" min="0" max="16" value="5"></label><label>Rotate <input id="er" type="number" min="0" max="15" value="0"></label><button id="eapply">Fill</button></div></section>
+</main><script type="module" src="app.js"></script></body></html>

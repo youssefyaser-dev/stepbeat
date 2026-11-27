@@ -1,0 +1,12 @@
+:root{--bg:#f6efe4;--card:#fffaf1;--ink:#2b2118;--mut:#8a7a68;--line:#e3d6c1;--off:#ece0cb;--accent:#e4572e;--c0:#e4572e;--c1:#f2a541;--c2:#3aa17e;--c3:#d6568a;--c4:#4a7fd1;--c5:#8a63c9}
+[data-theme=dark]{--bg:#17120f;--card:#211a15;--ink:#f3e8d8;--mut:#9d8d79;--line:#33291f;--off:#2c231b;--accent:#ff7a4d;--c0:#ff7a4d;--c1:#ffb85c;--c2:#5ed1a5;--c3:#ff7fb0;--c4:#7fa8f2;--c5:#b293f0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 'DM Mono',monospace}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 32px}h1{margin:0;font:600 30px 'Syne';letter-spacing:-.03em}h1 b{font-weight:800;color:var(--accent)}
+.top{display:flex;gap:10px}button,select,input[type=number]{font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 14px}button{cursor:pointer}button:hover{border-color:var(--accent)}#theme{width:38px;height:38px;padding:0;font-size:20px;line-height:1}
+main{max-width:980px;margin:auto;padding:0 32px 32px}.machine,.euc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;gap:8px}.track{display:grid;grid-template-columns:62px repeat(16,1fr);gap:6px;align-items:center}.track>span{font:600 12px 'Syne';letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.pad{aspect-ratio:1;border-radius:8px;border:0;background:var(--off);padding:0;position:relative}.pad:nth-child(4n+5){background:color-mix(in srgb,var(--off) 80%,var(--mut))}.pad.on{background:var(--c);box-shadow:0 3px 0 color-mix(in srgb,var(--c) 60%,black)}.pad.now{outline:3px solid var(--ink);outline-offset:1px}
+.ctl{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:22px}.go{background:var(--accent);color:#fff;border:0;font:800 14px 'Syne';letter-spacing:.08em;text-transform:uppercase;padding:11px 26px}
+label{font-size:12.5px;color:var(--mut);display:flex;gap:8px;align-items:center}label output{color:var(--ink);min-width:34px}input[type=range]{accent-color:var(--accent);width:150px}
+h2{font:600 12px 'Syne';letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin:0 0 12px}.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}input[type=number]{width:70px}
+@media(max-width:760px){main{padding:0 12px}.track{grid-template-columns:44px repeat(16,1fr);gap:3px}}
